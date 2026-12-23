@@ -1,0 +1,5 @@
+numero_inventaire;type_materiel;marque;modele;numero_serie;utilisateur;service;localisation;adresse_ip;adresse_mac;systeme_exploitation;date_acquisition;fournisseur;marche_bon_commande;prix_achat;date_fin_garantie;etat;observations
+;PC fixe;Dell;OptiPlex 7010;EX-IMPORT-001;Marie Dupont;État civil;Mairie - Bureau 12;192.168.10.21;AA:BB:CC:DD:EE:01;Windows 11 Pro;2024-03-15;Fournisseur Exemple;Marché 2024-07 / BC 2024-118;749,00;2027-03-15;En service;Exemple d'import - à adapter
+;PC portable;HP;ProBook 450;EX-IMPORT-002;Karim Benali;Direction des systèmes d'information;Mairie - Bureau 3;192.168.10.22;AA:BB:CC:DD:EE:02;Windows 11 Pro;2023-09-01;Fournisseur Exemple;Marché 2023-04 / BC 2023-090;899,99;2026-09-01;En service;Exemple d'import - à adapter
+;Imprimante;Canon;imageRUNNER C3226i;EX-IMPORT-003;;Accueil;Mairie - Rez-de-chaussée;192.168.10.30;AA:BB:CC:DD:EE:30;;2024-01-22;Fournisseur Exemple;Marché photocopieurs 2024;3200,00;2027-01-22;En service;Exemple d'import - à adapter
+;Écran;Iiyama;ProLite 24 pouces;EX-IMPORT-004;;Stock informatique;Réserve - Armoire B;;;;2025-02-05;Fournisseur Exemple;BC 2025-012;159,00;2028-02-05;En stock;Exemple d'import - à adapter
